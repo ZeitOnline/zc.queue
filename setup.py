@@ -23,7 +23,7 @@ def read(*rnames):
 
 setup(
     name="zc.queue",
-    version='3.0.dev0',
+    version='3.0+importlib',
     author="Zope Project",
     author_email="zope-dev@zope.dev",
     description=read('README.rst').splitlines()[0],
@@ -51,13 +51,9 @@ setup(
     ],
     url='https://github.com/zopefoundation/zc.queue',
     license="ZPL-2.1",
-    namespace_packages=['zc'],
-    packages=['zc', 'zc.queue'],
-    package_dir={'': 'src'},
     include_package_data=True,
     python_requires='>=3.9',
     install_requires=[
-        'setuptools',
         'ZODB',
         'persistent',
         'zope.interface',
